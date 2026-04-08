@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Choose Wisely ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+</head>
+
+<body>
+
+  <!-- Background -->
+  <div id="particles"></div>
+  <canvas id="heartCanvas"></canvas>
+  <!-- Screen 1 -->
+  <div id="screen1" class="container">
+    <div class="card">
+      
+      <!-- Name Generator -->
+      <div class="name-box">
+        <input type="text" id="nameInput" placeholder="Enter your name ❤️">
+        <button id="generateBtn">Generate Link 🔗</button>
+      </div>
+
+      <div id="linkBox" class="hidden">
+        <p id="generatedLink"></p>
+        <button id="copyBtn">Copy Link 📋</button>
+      </div>
+
+      <img id="stageGif" src="assets/can_i_ask_somthing.gif" class="gif">
+
+      <h2 id="question">Let me ask you something… ❤️</h2>
+
+      <div class="buttons">
+        <button id="yesBtn">Tell me ❤️</button>
+        </button>
+        <button id="noBtn">Not now 😏</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Screen 2 -->
+
+    <div id="screen2" class="container hidden">
+        <div class="card final-card">
+            
+            <h1>So… will you be mine?</h1>
+            <img id="proposalGif" src="assets/will_you_be_mine.gif" class="gif proposal-gif">
+            <p class="subtext">I promise to make every moment special ✨</p>
+
+            <div class="buttons final-buttons">
+            <button id="finalYes">Yes 💖</button>
+            <button id="finalNo">No 🙈</button>
+            </div>
+
+            <img id="danceGif" src="assets/yahha.gif" class="gif hidden">
+
+        </div>
+    </div>
+
+  <!-- Audio -->
+  <audio id="bgm" src="assets/Husband_And_Wife_Love_Bgm_Tamil.mp3" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
